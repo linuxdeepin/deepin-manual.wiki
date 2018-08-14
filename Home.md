@@ -1,1 +1,1 @@
-Welcome to the deepin-manual wiki!
+[中文版](https://github.com/linuxdeepin/deepin-manual/wiki/Home-zh_CN)
