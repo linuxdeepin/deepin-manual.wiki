@@ -11,4 +11,4 @@
 ## 如何提交
 
 手册编写完成后，需要放置到本项目中[手册存放的位置](https://github.com/linuxdeepin/deepin-manual/tree/master/manual)，如果是翻译的内容，则应该放置在具体的项目中。
-手册放置完成后，按照[开发者代码贡献指南](https://github.com/linuxdeepin/deepin-manual/tree/master/manual)中的代码提交部分提交到 [deepin-manual](https://cr.deepin.io/#/admin/projects/deepin-manual)项目即可。
+手册放置完成后，按照[开发者代码贡献指南](https://github.com/linuxdeepin/developer-center/wiki/Contribution-Guidelines-for-Developers#%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81)中的代码提交部分提交到 [deepin-manual](https://cr.deepin.io/#/admin/projects/deepin-manual)项目即可。
