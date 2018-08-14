@@ -31,7 +31,7 @@ Click the blue "Exit", it will jump to "Exit" section in that manual.
 
 #### External link: `[title](dman:///manualname#title)`.
 
-> Example：To update the applications, you can set in Control Center, specific operations refer to `[Update Settings](dman:///dde#Update Settings)`.。
+> Example：To update the applications, you can set in Control Center, specific operations refer to `[Update Settings](dman:///dde#Update Settings)`.
 
 - dde is the manual name of Desktop Environment.
 
