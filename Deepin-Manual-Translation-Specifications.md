@@ -5,7 +5,7 @@ The folder structure of manual is specified as below:
 ![hierarchy](https://images-cdn.shimo.im/ZCQqdIwib4wVegu3/deepin_repair.png!thumbnail)
 
 * "common" folder stores manual logo in svg format.
-* Languages folders named by en_US, zh_CN, and language abbreviations as in https://www.transifex.com/explore/languages/.
+* Language folders named by en_US, zh_CN, and language abbreviations as in https://www.transifex.com/explore/languages/.
 * “icon” folder stores icons in svg format.
 * "jpg" folder stores screenshots in jpg format;
 * index.md is the markdown file of manuals.
@@ -27,7 +27,7 @@ In Deepin Manual, some contents are linked to the same manual or other manuals.
 
 Click the blue "Exit", it will jump to "Exit" section in that manual.
 
-![store](https://images-cdn.shimo.im/yx8FR0gpNU8K9hi8/image.png)
+![store](https://images-cdn.shimo.im/lscbIQXFofMmprrW/clipboard_2018_08_14_09_10.png!thumbnail)
 
 #### External link: [title](dman:///manualname#title).
 
@@ -35,7 +35,7 @@ Click the blue "Exit", it will jump to "Exit" section in that manual.
 
 - dde is the manual name of Desktop Environment.
 
-![dde](https://images-cdn.shimo.im/NdyISEAxqjo5Vnun/image.png)
+![dde](https://images-cdn.shimo.im/LPsLW0nXYTk2lUSJ/clipboard_2018_08_14_09_11.png!thumbnail)
 
 
 ## Notices and Requirements
