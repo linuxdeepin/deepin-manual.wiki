@@ -29,7 +29,7 @@ Click the blue "Exit", it will jump to "Exit" section in that manual.
 
 ![store](https://images-cdn.shimo.im/lscbIQXFofMmprrW/clipboard_2018_08_14_09_10.png!thumbnail)
 
-#### External link: [title](dman:///manualname#title).
+#### External link: `[title](dman:///manualname#title)`.
 
 > Example：To update the applications, you can set in Control Center, specific operations refer to `[Update Settings](dman:///dde#Update Settings)`.。
 
